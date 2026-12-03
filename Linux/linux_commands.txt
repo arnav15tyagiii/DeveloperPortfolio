@@ -1,0 +1,28 @@
+LINUX COMMANDS AND THEIR FUNCTIONS
+
+1. whoami
+Purpose: Displays the username of the currently logged-in user.
+
+2. pwd
+Purpose: Displays the present working directory.
+
+3. uname -a
+Purpose: Displays Linux kernel and system information.
+
+4. cat /etc/os-release
+Purpose: Displays the Linux distribution and operating system version.
+
+5. ls
+Purpose: Lists files and directories in the current location.
+
+6. df -h
+Purpose: Displays disk space usage in a human-readable format.
+
+7. free -h
+Purpose: Displays RAM and memory usage information.
+
+8. date
+Purpose: Displays the current system date and time.
+
+CONCLUSION:
+These commands help users understand the Linux environment, inspect system resources and perform basic command-line operations.
