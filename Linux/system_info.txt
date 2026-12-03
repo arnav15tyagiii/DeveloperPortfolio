@@ -1,0 +1,34 @@
+LINUX SYSTEM INFORMATION
+========================
+
+Username: arnav
+Operating System: Ubuntu
+
+Commands Used:
+
+1. whoami
+   Displays the current logged-in username.
+
+2. pwd
+   Displays the present working directory.
+
+3. uname -a
+   Displays Linux kernel and system information.
+
+4. cat /etc/os-release
+   Displays operating system details.
+
+5. ls
+   Lists files and directories.
+
+6. df -h
+   Displays disk space usage.
+
+7. free -h
+   Displays memory usage.
+
+8. date
+   Displays the current date and time.
+
+Environment:
+Ubuntu Linux
